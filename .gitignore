@@ -1,0 +1,8 @@
+bin/
+obj/
+out/
+*.wav
+.vs/
+.vscode/
+.idea/
+*.user
